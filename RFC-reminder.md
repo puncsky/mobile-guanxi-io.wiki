@@ -66,11 +66,11 @@ Option 1 is preferred because it is simpler.
 ```tsx
 type Task = {
   id: string,
-  title: string,
-  due: Date,
-  done: boolean,
-  rrule: RRule
-  contacts: [Contact]
+  title?: string,
+  due?: Date,
+  done?: boolean,
+  rrule?: RRule
+  contacts?: [Contact]
 }
 ```
 
