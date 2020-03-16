@@ -1,4 +1,11 @@
-https://itnext.io/graphql-data-hiding-using-apollo-stack-ad1ea92fa85c
+## Encryption
+
+How to encrypt / decrypt?
+
+* `function encryptECIES(publicKey: string, content: string | Buffer): CipherObject`
+* `function decryptECIES(privateKey: string, cipherObject: CipherObject): Buffer | string`
+
+## Login and KDF
 
 use blockstack, but how to search/generate key?
 
