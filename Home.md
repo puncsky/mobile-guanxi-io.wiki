@@ -31,3 +31,6 @@ duckduckgo, gitlab
 1. 免费的话，是语言
 2. 收费的话，是支持的货币
 
+## 优势
+
+web, mobile, crypto
