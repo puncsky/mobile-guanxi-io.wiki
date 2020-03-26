@@ -18,3 +18,6 @@
 
 PR, 促销, 节日新功能, 会议, 内容营销, 合作关系(partnership), App Store 的功能更新。
 
+## 盈利
+
+duckduckgo, gitlab
